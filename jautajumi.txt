@@ -1,4 +1,21 @@
 Kura ir Latvijas galvaspilseta?|Liepaja|Riga|Daugavpils|2
+Kura ir Lietuvas galvaspilseta?|Vilnius|Kauna|Klaipeda|1
+Kura ir Igaunijas galvaspilseta?|Tartu|Parnava|Tallina|3
+Kura ir Francijas galvaspilseta?|Liona|Parize|Marsela|2
+Kura ir Australijas galvaspilseta?|Sidneja|Melburna|Kanbera|3
+Kura ir garaka upe, kas tek caur Latviju?|Daugava|Venta|Lielupe|1
+Kurs ir lielakais ezers Latvija?|Raznas ezers|Lubans|Burtnieks|2
+Kurs ir augstakais kalns Latvija?|Gaizinkalns|Munamegis|Zilaiskalns|1
+Kurs ir lielakais okeans?|Atlantijas|Indijas|Klusais|3
+Kura planeta ir vistuvak Saulei?|Venera|Merkurs|Marss|2
+Kura ir lielaka planeta Saules sistema?|Jupiters|Saturns|Neptuns|1
+Kads ir udens kimiskais apzimejums?|CO2|H2O|O2|2
+Kads ir zelta kimiskais simbols?|Ag|Fe|Au|3
+Cik grados pec Celsija udens varas normala spiediena?|90|100|120|2
+Cik kaulu ir pieauguša cilveka skeleta?|206|180|312|1
 Cik ir 7 * 8?|54|56|64|2
-Kurs ir C++ klases atributu piekluves limenis pec noklusejuma?|public|protected|private|3
-Si rinda ir bojata|tikai viena atbilde
+Cik ir 12 * 12?|124|132|144|3
+Cik ir kvadratsakne no 81?|9|8|7|1
+Cik minutes ir trijas stundas?|120|180|200|2
+Cik dienu ir garaja gada?|364|365|366|3
+Cik bitu ir viena baita?|8|16|4|1
