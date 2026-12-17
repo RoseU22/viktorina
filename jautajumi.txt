@@ -1,3 +1,4 @@
 Kura ir Latvijas galvaspilseta?|Liepaja|Riga|Daugavpils|2
 Cik ir 7 * 8?|54|56|64|2
 Kurs ir C++ klases atributu piekluves limenis pec noklusejuma?|public|protected|private|3
+Si rinda ir bojata|tikai viena atbilde
