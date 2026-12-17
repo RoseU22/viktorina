@@ -1,10 +1,9 @@
-#include "Jautajums.h"
+#include "Kratuve.h"
 #include <iostream>
 
 int main(){
-    Jautajums j;
-    if(j.noRindas("Cik ir 7 * 8?|54|56|64|2")){
-        j.paradit();
-    }
+    Kratuve kratuve("jautajumi.txt");
+    kratuve.ieladet();
+    std::cout << "Ieladeti jautajumi: " << kratuve.visi().size() << "\n";
     return 0;
 }
